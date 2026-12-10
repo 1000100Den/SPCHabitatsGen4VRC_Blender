@@ -1,0 +1,2 @@
+# SPCHabitatsGen4VRC_Blender
+スペースコロニーの簡易3Dモデルの手続き型生成、およびVRChatワールドとしてアップロードするための受け渡しパッケージの生成(受け取り側はSPCHabitatsGen4VRC_Unityが前提)
